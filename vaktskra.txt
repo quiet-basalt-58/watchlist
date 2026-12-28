@@ -1,20 +1,20 @@
 WATCH FILE FOR RESEARCH BOTS
 Ranking date: 2026-12-28
-Check code: 6C9728
+Check code: FA9924
 Copy the ranking date and the check code into the first line of your report.
 This is a research list, not a list of holdings. Questions are open questions, not facts.
 
 PART 1. FOCUS COMPANIES AND OPEN QUESTIONS (most important)
-- XPEV | XPeng | 9.2 bn USD, rank 18 in 2-10 bn USD | Named, paying factory customers for the IRON humanoid? Did mass production start in January 2027 as planned? Has the robotics unit's outside funding closed, and what stake does XPeng keep? December deliveries.
+- XPEV | XPeng | 9.2 bn USD, rank 18 in 2-10 bn USD | Named, paying factory customers for the IRON humanoid? Did mass production start in January 2027 as planned? Has the robotics unit's outside funding closed, and what stake does XPeng keep? December deliveries. Further insider sales (two executives sold in December 2026).
 - RIVN | Rivian | 19.2 bn USD, rank 32 in 10-50 bn USD | R2 ramp and automotive gross margin excluding regulatory credits. Cash runway. Uber robotaxi progress.
-- 9660.HK | Horizon Robotics | 7.1 bn USD, rank 8 in 2-10 bn USD | Are car makers moving to in-house chips? New design wins, robotics chips, new share issues.
+- 9660.HK | Horizon Robotics | 7.1 bn USD, rank 8 in 2-10 bn USD | Do shareholders approve the BYD share subscription announced on 27 December 2026? Does the BYD framework lead to binding orders? Are car makers moving to in-house chips? New design wins, robotics chips.
 - BIDU | Baidu | 20.9 bn USD, rank 17 in 10-50 bn USD | Apollo Go paid rides and new cities. Status of the Kunlunxin chip listing (filing or rumour?).
 - AUR | Aurora Innovation | 7.1 bn USD, rank 58 in 2-10 bn USD | Number of driverless trucks in paid service. Cash runway and new share issues.
 - SYM | Symbotic | 20.6 bn USD, rank 48 in 10-50 bn USD | Dependence on Walmart and SoftBank-linked customers. SoftBank share sales. Insider trades. Short-seller claims.
-- 9880.HK | UBTech Robotics | 4.7 bn USD, rank 21 in 2-10 bn USD | Repeat orders from the same factory, confirmed in filings. Gross margin on humanoids. Walker S2 speed versus a human worker.
+- 9880.HK | UBTech Robotics | 4.7 bn USD, rank 21 in 2-10 bn USD | Repeat orders from the same factory, confirmed in filings. Gross margin on humanoids. Walker S2 speed versus a human worker. Do China's export controls on legged robots (from 29 December 2026) cover Walker S2? How many robots have been delivered, not just produced?
 - NBIS | Nebius | 27.9 bn USD, rank 6 in 10-50 bn USD | How is capex funded: debt or new shares? New signed contracts. Data-centre delays.
 - IREN | IREN | 5.8 bn USD, rank 66 in 2-10 bn USD | New AI cloud customers beyond Microsoft. How is the funding gap closed? New share issues.
-- 6880.HK | Momenta | 4.4 bn USD, rank 9 in 2-10 bn USD | Lock-up expiry on 8 January 2027: who sells and how much? New car-maker wins. Robotaxi launches.
+- 6880.HK | Momenta | 4.4 bn USD, rank 9 in 2-10 bn USD | Shares can be sold from 8 January 2027 (last lock-up day 7 January): who sells and how much? New car-maker wins. Robotaxi launches.
 - HSAI | Hesai | 2.8 bn USD, rank 14 in 2-10 bn USD | Lidar volumes and prices, robotics lidar share, US restrictions.
 - AMBA | Ambarella | 1.5 bn USD, rank 24 in Under 2 bn USD | Design wins for automotive and robotics chips. Takeover interest (filing or rumour?).
 - PONY | Pony.ai | 1.3 bn USD, rank 6 in Under 2 bn USD | Fleet size, revenue per vehicle, overseas permits.
@@ -36,7 +36,7 @@ PART 1. FOCUS COMPANIES AND OPEN QUESTIONS (most important)
 
 PART 2. WATCHLIST: NOT YET CONVINCING, WHAT WOULD CHANGE THAT
 - PNG.V | Kraken Robotics (underwater technology; NOT Kraken Technology Group or the crypto exchange) | 746 m USD, rank 58 in Under 2 bn USD | 2027 guidance. Is the original business still shrinking? Gross margin.
-- ONDS | Ondas | 3.0 bn USD, rank 5 in 2-10 bn USD | Gross margin, share count, revenue from the DZYNE acquisition, lock-up end date for the shares paid for DZYNE.
+- ONDS | Ondas | 3.0 bn USD, rank 5 in 2-10 bn USD | Do holders sell after the lock-up ends on 2 January 2027 (44,999,998 shares, delivered 4 January)? Gross margin, share count, revenue from the DZYNE acquisition.
 - AAOI | Applied Optoelectronics | 2.8 bn USD, rank 6 in 2-10 bn USD | Shareholder vote on 29 January 2027 to raise authorised shares. Progress of the share sale. 800G deliveries.
 - OSS | One Stop Systems | 151 m USD, rank 15 in Under 2 bn USD | Cash and share count after the Novi Space purchase. Organic growth.
 - IONQ | IonQ | 11.9 bn USD, rank 9 in 10-50 bn USD | Platform revenue excluding the SkyWater foundry business.
@@ -106,4 +106,4 @@ Under 2 bn USD: PONY, 3952.HK, VOYG, DUE.DE, UPST, RXRX, 3752.HK, UMAC, SOUN, OS
 100-200 bn USD: 000333.SZ, MDT, 6758.T, ISRG, ABBN.SW, SYK, ARM, QCOM
 Over 200 bn USD: LRCX, ASML, 2330.TW, ANET, ANT, PLTR, AMD, LLY, SPCX, META, GOOGL, AMAT, 0700.HK, GEV, ORCL, AMZN, MSFT, SIE.DE, JNJ, 7203.T, INTC, TSLA
 
-END OF WATCH FILE 6C9728
+END OF WATCH FILE FA9924
