@@ -1,6 +1,6 @@
 WATCH FILE FOR RESEARCH BOTS
-Ranking date: 2026-12-28
-Check code: 93FCCA
+Ranking date: 2026-12-29
+Check code: 7796F1
 Copy the ranking date and the check code into the first line of your report.
 This is a research list, not a list of holdings. Questions are open questions, not facts.
 
@@ -59,7 +59,7 @@ Figures come from Yahoo Finance and may contain errors. Tell us if a filing says
 
 Under 2 bn USD (53 ranked)
 1. INOD | Innodata Inc. | score 82 | 1.1 bn USD | Strongest: P/S 3.0. Weakest: gross margin 42%, net margin 14%.
-2. 6166.TW | Adlink Technology Inc. | score 81 | 844 m USD | Strongest: P/S 1.8. Weakest: gross margin 35%, net margin 8%.
+2. 6166.TW | Adlink Technology Inc. | score 81 | 843 m USD | Strongest: P/S 1.8. Weakest: gross margin 35%, net margin 8%.
 3. BKSY | BlackSky Technology Inc. | score 78 | 698 m USD | Strongest: revenue +118% y/y. Weakest: net debt 0.02 bn $, shares +15% in a year.
 4. HUSQ-B.ST | Husqvarna AB (publ) | score 76 | 1.8 bn USD | Strongest: P/S 0.4. Weakest: net debt 0.74 bn $, shares +0% in a year.
 5. 056080.KQ | Yujin Robot Co., Ltd. | score 70 | 227 m USD | Strongest: revenue +124% y/y. Weakest: gross margin 5%, net margin -22%.
@@ -83,7 +83,7 @@ Under 2 bn USD (53 ranked)
 2. BE | Bloom Energy Corporation | score 77 | 63.3 bn USD | Strongest: revenue +138% y/y. Weakest: net debt 0.30 bn $, shares +25% in a year.
 3. NU | Nu Holdings Ltd. | score 76 | 64.0 bn USD | Strongest: revenue +48% y/y. Weakest: net margin 27%.
 4. CEG | Constellation Energy Corporation | score 76 | 96.7 bn USD | Strongest: P/S 2.8. Weakest: net debt 22.78 bn $, shares +13% in a year.
-5. 6503.T | Mitsubishi Electric Corporation | score 71 | 66.6 bn USD | Strongest: net cash 4.14 bn $, shares -0% in a year. Weakest: revenue +15% y/y.
+5. 6503.T | Mitsubishi Electric Corporation | score 71 | 66.7 bn USD | Strongest: net cash 4.14 bn $, shares -0% in a year. Weakest: revenue +15% y/y.
 
 100-200 bn USD (12 ranked)
 1. SNDK | Sandisk Corporation | score 100 | 101.0 bn USD | Scores near the top on every part: revenue +378% y/y.
@@ -92,12 +92,12 @@ Under 2 bn USD (53 ranked)
 4. MRVL | Marvell Technology, Inc. | score 82 | 145.5 bn USD | Strongest: net debt 1.35 bn $, shares +4% in a year. Weakest: P/S 13.8.
 5. KLAC | KLA Corporation | score 72 | 184.8 bn USD | Strongest: gross margin 61%, net margin 36%. Weakest: P/S 12.7.
 
-Over 200 bn USD (25 ranked)
+Over 200 bn USD (27 ranked)
 1. MU | Micron Technology, Inc. | score 100 | 844.0 bn USD | Scores near the top on every part: revenue +379% y/y.
 2. NVDA | NVIDIA Corporation | score 96 | 3,425.3 bn USD | Strongest: revenue +103% y/y. Weakest: P/S 9.5.
-3. 005930.KS | Samsung Electronics Co., Ltd. | score 95 | 869.2 bn USD | Strongest: revenue +127% y/y. Weakest: net cash 147.62 bn $, shares +12% in a year.
-4. LRCX | Lam Research Corporation | score 88 | 232.7 bn USD | Strongest: net cash 3.70 bn $, shares -1% in a year. Weakest: P/S 8.9.
-5. ASML | ASML Holding N.V. | score 87 | 540.4 bn USD | Strongest: net cash 11.49 bn $, shares -1% in a year. Weakest: P/S 12.8.
+3. 005930.KS | Samsung Electronics Co., Ltd. | score 95 | 870.6 bn USD | Strongest: revenue +127% y/y. Weakest: net cash 147.85 bn $, shares +12% in a year.
+4. AVGO | Broadcom Inc. | score 90 | 1,929.3 bn USD | Strongest: revenue +97% y/y. Weakest: P/S 18.1.
+5. DELL | Dell Technologies Inc. | score 90 | 228.9 bn USD | Strongest: revenue +103% y/y. Weakest: gross margin 20%, net margin 9%.
 
 PART 5. ALL OTHER TRACKED TICKERS (report only major news)
 Under 2 bn USD: PONY, VOYG, DUE.DE, 688306.SS, UPST, RXRX, UMAC, SOUN, OSS, PDYN, EMBLA.CO, 6104.T, LIDR, TTR1.DE, 688160.SS, QUBT, MYO, BTDR, PRCT, KSCP, 117730.KQ, SPIR, KDK, CYN, ATS, 2359.TW, SERV, AEVA, BBAI, XTIA, 688165.SS, DDD, 4585.TW, 7779.T, ENVX, MARA, OPEN, SSII, 603666.SS, BYND, NVTS, RDW, 090710.KQ, LFWD, KITT, 348340.KQ, SMR, SPCE, AMBA, RR, QS, FCEL, PNG.V, EOS.AX, 2590.HK, 3696.HK, 3752.HK, 9615.HK, 6731.HK, 2432.HK, 2498.HK, 6106.HK, 1021.HK, 3952.HK, PARRO.PA, 0035S0.KQ, MTRN.TA, FLEXQ.ST, ENRD, XBOT.V
@@ -105,6 +105,6 @@ Under 2 bn USD: PONY, VOYG, DUE.DE, 688306.SS, UPST, RXRX, UMAC, SOUN, OSS, PDYN
 10-50 bn USD: 6301.T, NBIS, EPI-A.ST, 002050.SZ, AFRM, COHR, 2395.TW, IONQ, SOFI, XYZ, CRWV, 7267.T, VST, 6752.T, 601100.SS, 7272.T, 688836.SS, 6902.T, HEXA-B.ST, DSY.PA, W, 6954.T, GMED, 066570.KS, 7012.T, RIVN, ZBH, UTHR, ROK, TEM, RRX, COIN, RKLB, AKAM, ASTS, CRL, MSTR, SYM, BIDU, 005380.KS, SMTC, S, SN.L, 6383.T
 50-100 bn USD: CVNA, 002415.SZ, VOLV-B.ST, HOOD, 1810.HK
 100-200 bn USD: ETN, 6758.T, ISRG, ABBN.SW, SYK, 000333.SZ, QCOM, MDT
-Over 200 bn USD: 2330.TW, ANET, AMAT, PLTR, ANT, AMD, LLY, SPCX, META, GOOGL, GEV, ORCL, AMZN, MSFT, SIE.DE, ARM, JNJ, 7203.T, INTC, TSLA, AVGO, DELL, 0700.HK
+Over 200 bn USD: LRCX, ASML, 2330.TW, ANET, AMAT, PLTR, ANT, AMD, LLY, SPCX, META, GOOGL, GEV, ORCL, AMZN, MSFT, SIE.DE, ARM, JNJ, 7203.T, INTC, TSLA, 0700.HK
 
-END OF WATCH FILE 93FCCA
+END OF WATCH FILE 7796F1
