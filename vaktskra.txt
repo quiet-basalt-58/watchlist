@@ -1,6 +1,6 @@
 WATCH FILE FOR RESEARCH BOTS
 Ranking date: 2026-12-29
-Check code: 7796F1
+Check code: 41CA75
 Copy the ranking date and the check code into the first line of your report.
 This is a research list, not a list of holdings. Questions are open questions, not facts.
 
@@ -8,6 +8,11 @@ PART 1. FOCUS COMPANIES AND OPEN QUESTIONS (most important)
 - XPEV | XPeng | 9.2 bn USD | Named, paying factory customers for the IRON humanoid? Did mass production start in January 2027 as planned? Has the robotics unit's outside funding closed, and what stake does XPeng keep? December deliveries. Further insider sales (two executives sold in December 2026).
 - RIVN | Rivian | 19.2 bn USD, rank 31 in 10-50 bn USD | How many R2 cars are affected by the front-window fault, and are deliveries delayed? Any recall? R2 ramp and automotive gross margin excluding regulatory credits. Cash runway. Uber robotaxi progress.
 - 9660.HK | Horizon Robotics | 7.1 bn USD | Do shareholders approve the BYD share subscription announced on 27 December 2026? Does the BYD framework lead to binding orders? Are car makers moving to in-house chips? New design wins, robotics chips.
+- RDDT | Reddit | 21.6 bn USD, rank 3 in 10-50 bn USD | Are daily users (up 12% in Q3 2026) and revenue (up 53%) slowing? Is traffic from Google search falling because of AI answers? Q4 results, around February 2027. Insider trades.
+- UBER | Uber | not ranked | Is growth in gross bookings (20% in Q3 2026) slowing? Does Waymo stay on Uber in Austin and Atlanta? How many driverless cars are on Uber? Insider trades.
+- NVDA | NVIDIA | 3,425.3 bn USD, rank 2 in Over 200 bn USD | Does the company keep its outlook of about 75% growth for fiscal 2028? Gross margin and inventory. Outcome of the board's own investigation of the CEO. Insider trades.
+- INOD | Innodata | 1.1 bn USD, rank 1 in Under 2 bn USD | Do both of the two largest customers stay (74% of revenue together in Q3 2026)? Revenue growth, new share issues, insider trades.
+- 005930.KS | Samsung Electronics | 879.2 bn USD, rank 3 in Over 200 bn USD | Chip division operating profit per quarter. Are AI memory (HBM) orders for 2027 confirmed by the company? Capex plan and shareholder payouts, expected in late January 2027.
 - BIDU | Baidu | 20.9 bn USD | Apollo Go paid rides and new cities. Status of the Kunlunxin chip listing (filing or rumour?).
 - AUR | Aurora Innovation | 7.1 bn USD, rank 47 in 2-10 bn USD | Number of driverless trucks in paid service. Cash runway and new share issues.
 - SYM | Symbotic | 20.6 bn USD | Dependence on Walmart and SoftBank-linked customers. SoftBank share sales. Insider trades. Short-seller claims.
@@ -25,7 +30,7 @@ PART 1. FOCUS COMPANIES AND OPEN QUESTIONS (most important)
 - 005380.KS | Hyundai Motor | 47.2 bn USD | Atlas: speed, how often a human has to step in, any independent test. Boston Dynamics ownership and listing plans.
 - AGLT | Agility Robotics | 4.3 bn USD | Digit 5 in paid use at a customer that is not a related party (64% of 2025 sales came from one)? Is the conditional order for 1,000 robots turning into revenue? Can the lock-up end early, possibly from 8 January 2027, if the share price stays at 12 dollars or more? Further sales by DCVC.
 - 2590.HK | Geek+ | 1.0 bn USD | Do orders turn into revenue and does the adjusted loss close? Paid orders for the Gino 1 humanoid.
-- CRDO | Credo Technology | 17.8 bn USD, rank 2 in 10-50 bn USD | Share of revenue from the largest customer. Who is it?
+- CRDO | Credo Technology | 17.8 bn USD, rank 2 in 10-50 bn USD | Does the largest customer (51% of revenue in the latest quarter) stay, and who is it? Next quarter's revenue against guidance of 645-655 million dollars, around early March 2027. Gross margin, inventory, insider trades.
 - OUST | Ouster | 2.1 bn USD, rank 27 in 2-10 bn USD | Organic growth without the Stereolabs acquisition. New share issues.
 - CGNX | Cognex | 8.2 bn USD, rank 29 in 2-10 bn USD | Order trend in logistics and factory automation. Guidance changes.
 - PATH | UiPath | 4.9 bn USD | Growth in annual recurring revenue and net retention.
@@ -35,7 +40,7 @@ PART 1. FOCUS COMPANIES AND OPEN QUESTIONS (most important)
 - TWST | Twist Bioscience | 8.0 bn USD, rank 44 in 2-10 bn USD | Gross margin and path to break-even. AI-driven demand.
 
 PART 2. WATCHLIST: NOT YET CONVINCING, WHAT WOULD CHANGE THAT
-- PNG.V | Kraken Robotics (underwater technology; NOT Kraken Technology Group or the crypto exchange) | 746 m USD | 2027 guidance. Is the original business still shrinking? Gross margin.
+- PNG.V | Kraken Robotics (underwater technology; NOT Kraken Technology Group or the crypto exchange) | 747 m USD | 2027 guidance. Is the original business still shrinking? Gross margin.
 - ONDS | Ondas | 2.9 bn USD, rank 5 in 2-10 bn USD | Do holders sell after the lock-up ends on 2 January 2027 (44,999,998 shares, delivered 4 January)? Gross margin, share count, revenue from the DZYNE acquisition.
 - AAOI | Applied Optoelectronics | 2.9 bn USD, rank 7 in 2-10 bn USD | Shareholder vote on 29 January 2027 to raise authorised shares. Progress of the share sale. 800G deliveries.
 - OSS | One Stop Systems | 156 m USD, rank 14 in Under 2 bn USD | Cash and share count after the Novi Space purchase. Organic growth.
@@ -62,7 +67,7 @@ Under 2 bn USD (53 ranked)
 2. 6166.TW | Adlink Technology Inc. | score 81 | 843 m USD | Strongest: P/S 1.8. Weakest: gross margin 35%, net margin 8%.
 3. BKSY | BlackSky Technology Inc. | score 78 | 698 m USD | Strongest: revenue +118% y/y. Weakest: net debt 0.02 bn $, shares +15% in a year.
 4. HUSQ-B.ST | Husqvarna AB (publ) | score 76 | 1.8 bn USD | Strongest: P/S 0.4. Weakest: net debt 0.74 bn $, shares +0% in a year.
-5. 056080.KQ | Yujin Robot Co., Ltd. | score 70 | 227 m USD | Strongest: revenue +124% y/y. Weakest: gross margin 5%, net margin -22%.
+5. 056080.KQ | Yujin Robot Co., Ltd. | score 70 | 228 m USD | Strongest: revenue +124% y/y. Weakest: gross margin 5%, net margin -22%.
 
 2-10 bn USD (54 ranked)
 1. 6268.T | Nabtesco Corporation | score 88 | 3.1 bn USD | Strongest: net cash 0.20 bn $, shares -3% in a year. Weakest: gross margin 31%, net margin 6%.
@@ -83,7 +88,7 @@ Under 2 bn USD (53 ranked)
 2. BE | Bloom Energy Corporation | score 77 | 63.3 bn USD | Strongest: revenue +138% y/y. Weakest: net debt 0.30 bn $, shares +25% in a year.
 3. NU | Nu Holdings Ltd. | score 76 | 64.0 bn USD | Strongest: revenue +48% y/y. Weakest: net margin 27%.
 4. CEG | Constellation Energy Corporation | score 76 | 96.7 bn USD | Strongest: P/S 2.8. Weakest: net debt 22.78 bn $, shares +13% in a year.
-5. 6503.T | Mitsubishi Electric Corporation | score 71 | 66.7 bn USD | Strongest: net cash 4.14 bn $, shares -0% in a year. Weakest: revenue +15% y/y.
+5. 6503.T | Mitsubishi Electric Corporation | score 71 | 67.3 bn USD | Strongest: net cash 4.14 bn $, shares -0% in a year. Weakest: revenue +15% y/y.
 
 100-200 bn USD (12 ranked)
 1. SNDK | Sandisk Corporation | score 100 | 101.0 bn USD | Scores near the top on every part: revenue +378% y/y.
@@ -95,7 +100,7 @@ Under 2 bn USD (53 ranked)
 Over 200 bn USD (27 ranked)
 1. MU | Micron Technology, Inc. | score 100 | 844.0 bn USD | Scores near the top on every part: revenue +379% y/y.
 2. NVDA | NVIDIA Corporation | score 96 | 3,425.3 bn USD | Strongest: revenue +103% y/y. Weakest: P/S 9.5.
-3. 005930.KS | Samsung Electronics Co., Ltd. | score 95 | 870.6 bn USD | Strongest: revenue +127% y/y. Weakest: net cash 147.85 bn $, shares +12% in a year.
+3. 005930.KS | Samsung Electronics Co., Ltd. | score 95 | 879.2 bn USD | Strongest: revenue +127% y/y. Weakest: net cash 147.91 bn $.
 4. AVGO | Broadcom Inc. | score 90 | 1,929.3 bn USD | Strongest: revenue +97% y/y. Weakest: P/S 18.1.
 5. DELL | Dell Technologies Inc. | score 90 | 228.9 bn USD | Strongest: revenue +103% y/y. Weakest: gross margin 20%, net margin 9%.
 
@@ -107,4 +112,4 @@ Under 2 bn USD: PONY, VOYG, DUE.DE, 688306.SS, UPST, RXRX, UMAC, SOUN, OSS, PDYN
 100-200 bn USD: ETN, 6758.T, ISRG, ABBN.SW, SYK, 000333.SZ, QCOM, MDT
 Over 200 bn USD: LRCX, ASML, 2330.TW, ANET, AMAT, PLTR, ANT, AMD, LLY, SPCX, META, GOOGL, GEV, ORCL, AMZN, MSFT, SIE.DE, ARM, JNJ, 7203.T, INTC, TSLA, 0700.HK
 
-END OF WATCH FILE 7796F1
+END OF WATCH FILE 41CA75
